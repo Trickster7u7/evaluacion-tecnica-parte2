@@ -348,8 +348,6 @@ git push -u origin main
 ---
 
 ## Evidencias del funcionamiento 
-![alt text](image.png)
-![alt text](image-1.png)
-
-
+<img width="1609" height="1014" alt="Captura de pantalla 2026-06-23 213742" src="https://github.com/user-attachments/assets/d0359b70-5a03-4bf9-9a97-005e3878c0da" />
+<img width="1516" height="977" alt="Captura de pantalla 2026-06-23 213805" src="https://github.com/user-attachments/assets/7fd48f66-839b-42e1-ab4b-360ef2674c55" />
 
